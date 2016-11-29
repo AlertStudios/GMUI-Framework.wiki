@@ -4,3 +4,4 @@
 * Better organization of controls' data types for better maintainability
 * Fixed negative integer input
 * Fixed bug with intpicker code
+* Fixed the code help message to show the parameter descriptions in GM:Studio for most script calls
