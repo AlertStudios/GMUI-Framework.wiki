@@ -1,3 +1,10 @@
+#v0.0.3
+* Added better control & group movement options
+* Added label control (needs more customization still)
+* Added optional callback actions for hovering, selecting, and value-change!
+* Fixed some bugs
+* Added an example of implementation in an object
+
 #v0.0.2
 * Re-Organized scripts to make it more clear on the separation of the "access level" of the scripts
 * Took out the switch statements for Actions and Interfaces to use specified scripts instead (more organized and flexible)
