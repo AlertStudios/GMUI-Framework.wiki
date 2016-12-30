@@ -4,6 +4,8 @@
 * Added functionality so layers work as intended
 * Added switch layer functionality
 * Added sprite replacement of controls
+* Change to ControlSetButton script to split the sprite into its own call
+* Started to implement a better error throw with the name of the object that called the script
 * Various bug fixes and code tweaks
 
 #v0.0.3
