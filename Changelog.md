@@ -1,3 +1,11 @@
+#v0.0.4
+* Fixed issue with different cell height for a grid
+* Fixed bug with GroupSetPositionActual script
+* Added functionality so layers work as intended
+* Added switch layer functionality
+* Added sprite replacement of controls
+* Various bug fixes and code tweaks
+
 #v0.0.3
 * Added better control & group movement options
 * Added label control (needs more customization still)
