@@ -1,7 +1,7 @@
 #v0.0.5
 * Added Control and Group transitions that work with multiple effect easings
 * Added Views support with view-snapping option
-* Various bug fixes
+* Various bug fixes and code cleanup
 
 #v0.0.4
 * Fixed issue with different cell height for a grid
