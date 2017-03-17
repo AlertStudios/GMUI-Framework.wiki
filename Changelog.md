@@ -1,3 +1,17 @@
+#v0.0.6
+* Group drawing procedure changed to work off of first control added
+* Added Hover-Off action of a control
+* Added fade in/out of control
+* Added fade in/out of a group
+* Added Tooltips to add to a control
+* Added fade in/out of tooltips
+* Added sprite map functionality to controls
+* Added sprite map functionality to groups
+* Added delete script to free memory from using GMUI data structures and GMUI objects
+* Added optional navigation keys to designate selecting next or previous controls
+* Fixed grid adjustment script bugs
+* Other script optimizations
+
 #v0.0.5
 * Added Control and Group transitions that work with multiple effect easings
 * Added Views support with view-snapping option
