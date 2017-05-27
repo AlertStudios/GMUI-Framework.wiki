@@ -1,3 +1,12 @@
+# v0.0.7
+* Added menus! Most functionality of groups should also work with menus.
+* Fixed anchoring bug for controls inside of groups
+* Fixed anchoring bug for groups in the room if the group is moved or the grid size is changed
+* Fixed problem in demo for clicking outside of a group
+* Added option for clicking outside of a group or menu to switch back to the previous layer
+* Added popups for confirmations and alerts
+* Added basic slider control
+
 # v0.0.6
 * Group drawing procedure changed to work off of first control added
 * Added Hover-Off action of a control
