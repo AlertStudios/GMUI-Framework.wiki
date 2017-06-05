@@ -1,5 +1,6 @@
 # v0.0.7
 * Added menus! Most functionality of groups should also work with menus.
+* Multiple menu and popup support!
 * Fixed anchoring bug for controls inside of groups
 * Fixed anchoring bug for groups in the room if the group is moved or the grid size is changed
 * Fixed problem in demo for clicking outside of a group
