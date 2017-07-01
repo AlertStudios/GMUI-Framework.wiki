@@ -6,7 +6,7 @@
 * Fixed problem in demo for clicking outside of a group
 * Added option for clicking outside of a group or menu to switch back to the previous layer
 * Added popups for confirmations and alerts
-* Added basic slider control
+* Added basic slider settings (Drawing WIP)
 
 # v0.0.6
 * Group drawing procedure changed to work off of first control added
