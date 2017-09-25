@@ -1,3 +1,4 @@
+This is the old changelog before creating the releases
 # v0.0.7
 * Added menus! Most functionality of groups should also work with menus.
 * Multiple menu and popup support!
