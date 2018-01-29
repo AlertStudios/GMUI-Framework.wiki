@@ -5,4 +5,6 @@
 * Layer is no longer needed when creating controls or groups.
 * The active layer is set to a new layer, or by calling GMUI_SetOnLayer()
 * Bugfix: Incorrect scaling offset on group spritemap
+* Positioning a control in a group will now stay relative to the group position
+
 
