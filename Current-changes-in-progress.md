@@ -6,5 +6,5 @@
 * The active layer is set to a new layer, or by calling GMUI_SetOnLayer()
 * Bugfix: Incorrect scaling offset on group spritemap
 * Positioning a control in a group will now stay relative to the group position
-
+* Added option to 'consume' mouse event by clearing the state after clicking a GMUI control
 
