@@ -4,4 +4,4 @@ GMUI is currently in the beta stage, but is very capable of enhancing the develo
 
 Implementing GMUI is not too difficult, but the marketplace library will be coming soon to make it even easier.
 
-Follow the guide to get started and build out your interface in record time!
+[Follow the Guide here](0.-GMUI-Docs) to get started and build out your interface in record time!
